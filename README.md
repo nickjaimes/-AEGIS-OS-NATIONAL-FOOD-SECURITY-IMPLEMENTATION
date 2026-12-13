@@ -794,3 +794,9 @@ Powered by DEEPSEEK AI RESEARCH TECHNOLOGY
 🌾 FROM FARM TO FORK - AEGIS OS ENSURES EVERY PERSON HAS ACCESS TO SAFE, NUTRITIOUS, AND SUSTAINABLE FOOD! 🍽️
 
 This implementation transforms food systems from vulnerable supply chains to resilient, intelligent networks that guarantee food security for current and future generations while protecting our planetary resources.
+
+## Index
+
+This repository is a single-document package — its complete document is this `README.md` itself, read top to bottom.
+
+*Companion file: `LICENSE`.*
